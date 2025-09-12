@@ -1,6 +1,5 @@
 //
-//  main.cpp
-//  squireTangle
+//  myCA.cpp
 //
 //  Created by Nchimunya Masenke on 12/09/2025.
 //

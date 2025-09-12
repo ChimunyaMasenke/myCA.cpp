@@ -7,7 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		4EDCAF642E744EB100E8D62C /* squireTangle.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 4EDCAF632E744EB100E8D62C /* squireTangle.cpp */; };
+		4EDCAF642E744EB100E8D62C /* myCA.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 4EDCAF632E744EB100E8D62C /* myCA.cpp */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXCopyFilesBuildPhase section */
@@ -23,8 +23,8 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
-		4EDCAF602E744EB100E8D62C /* squireTangle */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = squireTangle; sourceTree = BUILT_PRODUCTS_DIR; };
-		4EDCAF632E744EB100E8D62C /* squireTangle.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = squireTangle.cpp; sourceTree = "<group>"; };
+		4EDCAF602E744EB100E8D62C /* myCA */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = myCA; sourceTree = BUILT_PRODUCTS_DIR; };
+		4EDCAF632E744EB100E8D62C /* myCA.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = myCA.cpp; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -41,7 +41,7 @@
 		4EDCAF572E744EB100E8D62C = {
 			isa = PBXGroup;
 			children = (
-				4EDCAF622E744EB100E8D62C /* squireTangle */,
+				4EDCAF622E744EB100E8D62C /* myCA */,
 				4EDCAF612E744EB100E8D62C /* Products */,
 			);
 			sourceTree = "<group>";
@@ -49,25 +49,25 @@
 		4EDCAF612E744EB100E8D62C /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				4EDCAF602E744EB100E8D62C /* squireTangle */,
+				4EDCAF602E744EB100E8D62C /* myCA */,
 			);
 			name = Products;
 			sourceTree = "<group>";
 		};
-		4EDCAF622E744EB100E8D62C /* squireTangle */ = {
+		4EDCAF622E744EB100E8D62C /* myCA */ = {
 			isa = PBXGroup;
 			children = (
-				4EDCAF632E744EB100E8D62C /* squireTangle.cpp */,
+				4EDCAF632E744EB100E8D62C /* myCA.cpp */,
 			);
-			path = squireTangle;
+			path = myCA;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		4EDCAF5F2E744EB100E8D62C /* squireTangle */ = {
+		4EDCAF5F2E744EB100E8D62C /* myCA */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 4EDCAF672E744EB100E8D62C /* Build configuration list for PBXNativeTarget "squireTangle" */;
+			buildConfigurationList = 4EDCAF672E744EB100E8D62C /* Build configuration list for PBXNativeTarget "myCA" */;
 			buildPhases = (
 				4EDCAF5C2E744EB100E8D62C /* Sources */,
 				4EDCAF5D2E744EB100E8D62C /* Frameworks */,
@@ -77,9 +77,9 @@
 			);
 			dependencies = (
 			);
-			name = squireTangle;
+			name = myCA;
 			productName = squireTangle;
-			productReference = 4EDCAF602E744EB100E8D62C /* squireTangle */;
+			productReference = 4EDCAF602E744EB100E8D62C /* myCA */;
 			productType = "com.apple.product-type.tool";
 		};
 /* End PBXNativeTarget section */
@@ -96,7 +96,7 @@
 					};
 				};
 			};
-			buildConfigurationList = 4EDCAF5B2E744EB100E8D62C /* Build configuration list for PBXProject "squireTangle" */;
+			buildConfigurationList = 4EDCAF5B2E744EB100E8D62C /* Build configuration list for PBXProject "myCA" */;
 			compatibilityVersion = "Xcode 14.0";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
@@ -109,7 +109,7 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				4EDCAF5F2E744EB100E8D62C /* squireTangle */,
+				4EDCAF5F2E744EB100E8D62C /* myCA */,
 			);
 		};
 /* End PBXProject section */
@@ -119,7 +119,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				4EDCAF642E744EB100E8D62C /* squireTangle.cpp in Sources */,
+				4EDCAF642E744EB100E8D62C /* myCA.cpp in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -254,7 +254,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		4EDCAF5B2E744EB100E8D62C /* Build configuration list for PBXProject "squireTangle" */ = {
+		4EDCAF5B2E744EB100E8D62C /* Build configuration list for PBXProject "myCA" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				4EDCAF652E744EB100E8D62C /* Debug */,
@@ -263,7 +263,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		4EDCAF672E744EB100E8D62C /* Build configuration list for PBXNativeTarget "squireTangle" */ = {
+		4EDCAF672E744EB100E8D62C /* Build configuration list for PBXNativeTarget "myCA" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				4EDCAF682E744EB100E8D62C /* Debug */,
